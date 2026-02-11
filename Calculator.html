@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        div{
+            text-align: center;
+            /* margin-left: 150px; */
+            margin-top: 100px;
+            border:2px solid;
+            width:45vmin;
+            height: 50vmin;
+            border-radius: 6vmin;
+            background-color:gray;
+            color: white;
+            padding: 10px; 
+        }
+        #display{
+            width:163px;
+            height:24px;
+            /* border:2px solid; */
+            border-radius: 1vmin;
+            box-shadow: 0px 0px 3px blue;
+            margin-top: 30px;
+        
+            
+        }
+        h2{
+            color:orange;
+            text-shadow: 0px 0px 4px red;
+            
+        }
+        button{
+            width:6vmin;
+            height:6vmin;
+            /* border:2px solid; */
+            border-radius: 50%;
+            box-shadow: 0px 0px 2px red;
+        }
+    </style>
+    <center>
+     
+    <div>
+        <h2>Calculator</h2>
+        <input type="text" id="display" name=" ">
+        <br>
+        <button onclick="calculate('1')">1</button>
+        <button onclick="calculate('2')">2</button>
+        <button onclick="calculate('3')">3</button>
+        <button onclick="calculate('+')">+</button>
+        <br>
+        <button onclick="calculate('4')">4</button>
+        <button onclick="calculate('5')">5</button>
+        <button onclick="calculate('6')">6</button>
+        <button onclick="calculate('-')">-</button>
+        <br>
+        <button onclick="calculate('7')">7</button>
+        <button onclick="calculate('8')">8</button>
+        <button onclick="calculate('9')">9</button>
+        <button onclick="calculate('*')">*</button>
+        <br>
+        <button onclick="calculate('/')">/</button>
+        <button onclick="calculate('0')">0</button>
+        <button onclick="clear1()">c</button>
+        <button onclick="equals()">=</button>
+
+    </div>
+    </center>
+    <script src="./Calculator.js"></script>
+</body>
+</html>

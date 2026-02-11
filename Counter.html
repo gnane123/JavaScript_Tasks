@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            border:2px solid;
+            margin:auto;
+            width:18vw;
+            height: 20vh;
+            padding:20px;
+            text-align: center;
+            margin-top: 20vmin;
+            border-radius: 20px;
+            border: none;
+            box-shadow: 0px 0px 20px aqua;
+        }
+        #display{
+            color: white;
+            font-size: 6vmin;
+            /* transform: top; */
+
+        }
+        #dec{
+            border-radius: 1vmin;
+            background-color: red;
+            box-shadow: 0px 0px 4px red;
+            border: none;
+            width: 5vmin;
+            height: 4vmin;
+        }
+        #reset{
+            border-radius: 1vmin;
+            background-color: blue;
+            box-shadow: 0px 0px 4px blue;
+            border: none;
+            width: 8vmin;
+            height: 4vmin;
+        }
+        #inc{
+            border-radius: 1vmin;
+            background-color: green;
+            box-shadow: 0px 0px 4px green;
+            border: none;
+            width: 5vmin;
+            height: 4vmin;
+        }
+        .card button{
+            color: white;
+            
+        }
+         
+    </style>
+    <div class="card">
+        <h1 id="display">0</h1>
+        <button id="dec">-</button>
+        <button id="reset">Reset</button>
+        <button id="inc">+</button>
+    </div>
+    <script src="./Counter.js"></script>
+</body>
+</html>
